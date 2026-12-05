@@ -1,5 +1,5 @@
 {
- "fitted_as_of": "2026-12-04",
+ "fitted_as_of": "2026-12-05",
  "half_life_days": 180,
  "base_rate": 1.219,
  "home_advantage": 1.249,
@@ -22,7 +22,7 @@
   {
    "team": "Arsenal",
    "attack": 0.305,
-   "defence": 0.669
+   "defence": 0.67
   },
   {
    "team": "Chelsea",
@@ -52,7 +52,7 @@
   {
    "team": "Newcastle",
    "attack": 0.152,
-   "defence": 0.032
+   "defence": 0.033
   },
   {
    "team": "Luton",
@@ -82,7 +82,7 @@
   {
    "team": "Coventry",
    "attack": -0.022,
-   "defence": -0.259
+   "defence": -0.258
   },
   {
    "team": "Ipswich",
@@ -92,7 +92,7 @@
   {
    "team": "Tottenham",
    "attack": -0.062,
-   "defence": 0.124
+   "defence": 0.125
   },
   {
    "team": "Crystal Palace",
@@ -102,17 +102,17 @@
   {
    "team": "Everton",
    "attack": -0.112,
-   "defence": 0.138
+   "defence": 0.139
   },
   {
    "team": "Fulham",
    "attack": -0.14,
-   "defence": 0.176
+   "defence": 0.177
   },
   {
    "team": "Sheffield United",
    "attack": -0.23,
-   "defence": -0.617
+   "defence": -0.625
   },
   {
    "team": "Burnley",
@@ -126,13 +126,13 @@
   },
   {
    "team": "Wolves",
-   "attack": -0.367,
-   "defence": -0.136
+   "attack": -0.368,
+   "defence": -0.135
   },
   {
    "team": "Leicester",
    "attack": -0.48,
-   "defence": -0.316
+   "defence": -0.315
   },
   {
    "team": "Southampton",
