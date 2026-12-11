@@ -1,28 +1,28 @@
 {
- "fitted_as_of": "2026-12-10",
+ "fitted_as_of": "2026-12-11",
  "half_life_days": 180,
- "base_rate": 1.219,
+ "base_rate": 1.218,
  "home_advantage": 1.247,
  "teams": [
   {
    "team": "Man City",
-   "attack": 0.415,
-   "defence": 0.322
+   "attack": 0.414,
+   "defence": 0.323
   },
   {
    "team": "Chelsea",
-   "attack": 0.299,
+   "attack": 0.3,
    "defence": -0.051
   },
   {
    "team": "Arsenal",
    "attack": 0.296,
-   "defence": 0.65
+   "defence": 0.649
   },
   {
    "team": "Brentford",
    "attack": 0.294,
-   "defence": 0.248
+   "defence": 0.249
   },
   {
    "team": "Liverpool",
@@ -56,12 +56,12 @@
   },
   {
    "team": "Luton",
-   "attack": 0.068,
-   "defence": -0.427
+   "attack": 0.069,
+   "defence": -0.429
   },
   {
    "team": "Hull",
-   "attack": 0.06,
+   "attack": 0.061,
    "defence": 0.41
   },
   {
@@ -76,7 +76,7 @@
   },
   {
    "team": "West Ham",
-   "attack": -0.018,
+   "attack": -0.017,
    "defence": -0.083
   },
   {
@@ -86,38 +86,38 @@
   },
   {
    "team": "Nott'm Forest",
-   "attack": -0.045,
-   "defence": 0.181
+   "attack": -0.044,
+   "defence": 0.18
   },
   {
    "team": "Ipswich",
-   "attack": -0.05,
-   "defence": -0.314
+   "attack": -0.049,
+   "defence": -0.315
   },
   {
    "team": "Tottenham",
-   "attack": -0.058,
+   "attack": -0.059,
    "defence": 0.138
   },
   {
    "team": "Everton",
-   "attack": -0.087,
+   "attack": -0.086,
    "defence": 0.105
   },
   {
    "team": "Fulham",
    "attack": -0.106,
-   "defence": 0.147
-  },
-  {
-   "team": "Sheffield United",
-   "attack": -0.233,
-   "defence": -0.628
+   "defence": 0.148
   },
   {
    "team": "Burnley",
    "attack": -0.237,
-   "defence": -0.266
+   "defence": -0.265
+  },
+  {
+   "team": "Sheffield United",
+   "attack": -0.243,
+   "defence": -0.63
   },
   {
    "team": "Sunderland",
@@ -126,12 +126,12 @@
   },
   {
    "team": "Wolves",
-   "attack": -0.37,
+   "attack": -0.369,
    "defence": -0.14
   },
   {
    "team": "Leicester",
-   "attack": -0.481,
+   "attack": -0.48,
    "defence": -0.319
   },
   {
