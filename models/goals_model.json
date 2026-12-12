@@ -1,5 +1,5 @@
 {
- "fitted_as_of": "2026-12-11",
+ "fitted_as_of": "2026-12-12",
  "half_life_days": 180,
  "base_rate": 1.218,
  "home_advantage": 1.247,
@@ -17,7 +17,7 @@
   {
    "team": "Arsenal",
    "attack": 0.296,
-   "defence": 0.649
+   "defence": 0.65
   },
   {
    "team": "Brentford",
@@ -27,12 +27,12 @@
   {
    "team": "Liverpool",
    "attack": 0.272,
-   "defence": 0.19
+   "defence": 0.189
   },
   {
    "team": "Aston Villa",
    "attack": 0.209,
-   "defence": -0.019
+   "defence": -0.018
   },
   {
    "team": "Brighton",
@@ -96,7 +96,7 @@
   },
   {
    "team": "Tottenham",
-   "attack": -0.059,
+   "attack": -0.058,
    "defence": 0.138
   },
   {
@@ -126,7 +126,7 @@
   },
   {
    "team": "Wolves",
-   "attack": -0.369,
+   "attack": -0.37,
    "defence": -0.14
   },
   {
