@@ -79,13 +79,13 @@ locked_at,round,kickoff,HomeTeam,AwayTeam,prob_H,prob_D,prob_A,prediction,predic
 2026-12-05T20:04Z,14,2026-12-06T14:00Z,Everton,Fulham,0.406,0.3,0.293,H,1-0,"1-0 14%, 1-1 13%, 0-0 13%",1.14,0.92,H,D,2-2,False,False,0,H,football-data
 2026-12-05T20:04Z,14,2026-12-06T14:00Z,Newcastle,Sunderland,0.558,0.245,0.197,H,1-0,"1-0 13%, 1-1 12%, 2-0 11%",1.64,0.86,H,A,0-1,False,False,0,H,football-data
 2026-12-05T20:04Z,14,2026-12-06T16:30Z,Tottenham,Arsenal,0.188,0.267,0.545,A,0-1,"0-1 16%, 1-1 12%, 0-2 12%",0.73,1.46,H,D,1-1,False,False,0,A,football-data
-2026-12-11T23:02Z,15,2026-12-12T15:00Z,Fulham,Brentford,0.285,0.267,0.449,A,0-1,"1-1 13%, 0-1 12%, 1-0 9%",1.07,1.41,A,A,0-2,True,False,1,,fixturedownload
-2026-12-11T23:02Z,15,2026-12-12T15:00Z,Ipswich,Newcastle,0.293,0.226,0.481,A,1-2,"1-1 10%, 1-2 9%, 0-1 7%",1.4,1.85,A,A,0-3,True,False,1,,fixturedownload
-2026-12-11T23:02Z,15,2026-12-12T15:00Z,Liverpool,Leeds,0.472,0.262,0.266,H,1-0,"1-1 12%, 1-0 12%, 2-1 9%",1.47,1.04,H,D,0-0,False,False,0,,fixturedownload
-2026-12-11T23:02Z,15,2026-12-12T17:30Z,Man City,Chelsea,0.645,0.183,0.173,H,2-1,"2-1 9%, 2-0 8%, 1-1 8%",2.42,1.19,A,D,3-3,False,False,0,,fixturedownload
-2026-12-12T14:08Z,15,2026-12-13T14:00Z,Arsenal,Bournemouth,0.605,0.235,0.159,H,1-0,"1-0 15%, 2-0 13%, 1-1 11%",1.71,0.74,H,H,4-1,True,False,1,,fixturedownload
-2026-12-12T14:08Z,15,2026-12-13T14:00Z,Brighton,Everton,0.599,0.239,0.163,H,1-0,"1-0 15%, 2-0 13%, 1-1 11%",1.68,0.74,H,H,2-1,True,False,1,,fixturedownload
-2026-12-12T14:08Z,15,2026-12-13T14:00Z,Sunderland,Nott'm Forest,0.317,0.311,0.372,A,0-1,"0-1 14%, 0-0 14%, 1-1 13%",0.93,1.04,H,D,2-2,False,False,0,,fixturedownload
-2026-12-13T05:53Z,15,2026-12-13T16:30Z,Coventry,Aston Villa,0.279,0.214,0.506,A,1-2,"1-2 9%, 1-1 9%, 2-2 7%",1.47,2.03,A,A,0-6,True,False,1,,fixturedownload
-2026-12-13T05:53Z,15,2026-12-13T19:00Z,Crystal Palace,Man United,0.355,0.221,0.424,A,1-2,"1-1 9%, 1-2 8%, 2-1 8%",1.69,1.85,A,H,2-1,False,False,0,,fixturedownload
-2026-12-13T21:05Z,15,2026-12-14T20:00Z,Hull,Tottenham,0.517,0.276,0.207,H,1-0,"1-0 16%, 1-1 12%, 0-0 12%",1.39,0.77,H,,,,,,,
+2026-12-11T23:02Z,15,2026-12-12T15:00Z,Fulham,Brentford,0.285,0.267,0.449,A,0-1,"1-1 13%, 0-1 12%, 1-0 9%",1.07,1.41,A,A,0-2,True,False,1,A,football-data
+2026-12-11T23:02Z,15,2026-12-12T15:00Z,Ipswich,Newcastle,0.293,0.226,0.481,A,1-2,"1-1 10%, 1-2 9%, 0-1 7%",1.4,1.85,A,A,0-3,True,False,1,A,football-data
+2026-12-11T23:02Z,15,2026-12-12T15:00Z,Liverpool,Leeds,0.472,0.262,0.266,H,1-0,"1-1 12%, 1-0 12%, 2-1 9%",1.47,1.04,H,D,0-0,False,False,0,H,football-data
+2026-12-11T23:02Z,15,2026-12-12T17:30Z,Man City,Chelsea,0.645,0.183,0.173,H,2-1,"2-1 9%, 2-0 8%, 1-1 8%",2.42,1.19,A,D,3-3,False,False,0,H,football-data
+2026-12-12T14:08Z,15,2026-12-13T14:00Z,Arsenal,Bournemouth,0.605,0.235,0.159,H,1-0,"1-0 15%, 2-0 13%, 1-1 11%",1.71,0.74,H,H,4-1,True,False,1,H,football-data
+2026-12-12T14:08Z,15,2026-12-13T14:00Z,Brighton,Everton,0.599,0.239,0.163,H,1-0,"1-0 15%, 2-0 13%, 1-1 11%",1.68,0.74,H,H,2-1,True,False,1,H,football-data
+2026-12-12T14:08Z,15,2026-12-13T14:00Z,Sunderland,Nott'm Forest,0.317,0.311,0.372,A,0-1,"0-1 14%, 0-0 14%, 1-1 13%",0.93,1.04,H,D,2-2,False,False,0,A,football-data
+2026-12-13T05:53Z,15,2026-12-13T16:30Z,Coventry,Aston Villa,0.279,0.214,0.506,A,1-2,"1-2 9%, 1-1 9%, 2-2 7%",1.47,2.03,A,A,0-6,True,False,1,A,football-data
+2026-12-13T05:53Z,15,2026-12-13T19:00Z,Crystal Palace,Man United,0.355,0.221,0.424,A,1-2,"1-1 9%, 1-2 8%, 2-1 8%",1.69,1.85,A,H,2-1,False,False,0,A,football-data
+2026-12-13T21:05Z,15,2026-12-14T20:00Z,Hull,Tottenham,0.517,0.276,0.207,H,1-0,"1-0 16%, 1-1 12%, 0-0 12%",1.39,0.77,H,H,2-0,True,False,1,A,football-data
