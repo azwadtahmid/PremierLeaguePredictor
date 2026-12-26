@@ -1,5 +1,5 @@
 {
- "fitted_as_of": "2026-12-25",
+ "fitted_as_of": "2026-12-26",
  "half_life_days": 180,
  "base_rate": 1.245,
  "home_advantage": 1.212,
@@ -52,7 +52,7 @@
   {
    "team": "Bournemouth",
    "attack": 0.117,
-   "defence": 0.127
+   "defence": 0.126
   },
   {
    "team": "Luton",
@@ -86,7 +86,7 @@
   },
   {
    "team": "Everton",
-   "attack": -0.085,
+   "attack": -0.084,
    "defence": 0.092
   },
   {
@@ -101,7 +101,7 @@
   },
   {
    "team": "Fulham",
-   "attack": -0.172,
+   "attack": -0.173,
    "defence": 0.097
   },
   {
@@ -117,7 +117,7 @@
   {
    "team": "Sheffield United",
    "attack": -0.24,
-   "defence": -0.624
+   "defence": -0.623
   },
   {
    "team": "Sunderland",
@@ -126,7 +126,7 @@
   },
   {
    "team": "Wolves",
-   "attack": -0.371,
+   "attack": -0.372,
    "defence": -0.123
   },
   {
@@ -136,7 +136,7 @@
   },
   {
    "team": "Southampton",
-   "attack": -0.659,
+   "attack": -0.658,
    "defence": -0.405
   }
  ]
